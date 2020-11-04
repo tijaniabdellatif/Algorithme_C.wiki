@@ -53,7 +53,7 @@ Alors pour résumer une variable en C est un conteneur en mémoire permettant de
 ```diff
 -<type> nom_variable = value;
 ```
-* [les variables en mémoire ](https://miro.com/welcomeonboard/aHGMs4WU33WbEj01k9RPunBOVh5OpdyWcG4Gy8slgsEjg2DtjpG0OaaQwc6ErgjM)
+🏷️ Visitez ce lien : [les variables en mémoire](https://miro.com/welcomeonboard/aHGMs4WU33WbEj01k9RPunBOVh5OpdyWcG4Gy8slgsEjg2DtjpG0OaaQwc6ErgjM)
 
  ## _Hints_ :question: 
  
