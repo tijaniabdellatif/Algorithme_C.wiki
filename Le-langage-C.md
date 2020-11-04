@@ -1,7 +1,7 @@
 ## Le langage C : 
 `C` est un langage de programmation qui a été créer par `DENIS RITCHIE`, c'est un langage impérative, il a été inventé pour écrire UNIX et on trouve plusieurs langages avec une écriture similaire 
 
-### PHP : 
+### _PHP_ : 
 ***
 ```CSS
  function hello($age)
@@ -10,7 +10,7 @@
 }
 ```
 
- ### C : 
+ ### _C_ : 
 ***
 ```CSS
 int somme (int a , int b)
@@ -18,7 +18,7 @@ int somme (int a , int b)
     return a+b
 }
 ```
-### Pour conclure : 
+## Pour conclure : 
 
 * C est un langage de programmation impérative; On donne des ordres aux machines 
 * C'est un langage Fonctionnel
