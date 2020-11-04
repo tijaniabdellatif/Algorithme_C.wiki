@@ -23,3 +23,6 @@ int somme (int a , int b)
 * C est un langage de programmation impérative; On donne des ordres aux machines 
 * C'est un langage Fonctionnel
 * Il interagit directement avec le système donc automatiquement avec la mémoire
+
+
+**Let's Discover**  皆さん - みなさん   :question: :question:
