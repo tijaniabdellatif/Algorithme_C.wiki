@@ -84,3 +84,27 @@ int main()
 }
 
 ```
+
+## Hints ❓ 
+
+* Analysons le code suivant : 
+
+```CSS
+#include<stdio.h> //bibliotque standard input output (stdio = standard input output)
+
+int main()
+{ 
+printf("Hello everybody\n");
+
+return 0; //success compilation
+
+}
+```
+💯 Sur l'entête de programme on constate l'inclusion d'une bibliothèque nommé : `#include<stdio.h>`
+
+A vrai dire pour permettre au compilateur de reconnaitre la fonction `printf()`, il est obligatoirement nécessaire de déclarer en haut la bibliothèque `stdio.h`, en `C` il existe des milliers de bibliothèque prédéfinies qui nous permettent d'appeler des fonctions 
+
+* `math.h` : Bibliothèque des opérations mathématique comme racine carré, cosinus, sinus  (`sqrt()`)
+* `stdlib.h` :  Bibliothèque d'utilisation de plusieurs fonctions comme `sizeof()`
+
+On peut aussi créer nos propres bibliothèque et les injecter dans l'endroit de la compilation qui est toujours le fichier `main.c` qui contient la fonction de démarrage `int main()`
