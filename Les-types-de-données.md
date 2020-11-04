@@ -9,7 +9,7 @@
 | ``` 1 octet```  | ``` 8 bits``` |
 | ``` 1 bit ``` | ``` 01010110```  |
 
-[Visitez ce lien || Système de numération ](https://sti.discip.ac-caen.fr/IMG/pdf/la_numeration.pdf)
+🏷️  Visitez ce lien : [ Système de numération ](https://sti.discip.ac-caen.fr/IMG/pdf/la_numeration.pdf)
 
 ## les types de donnée primitifs:
 
