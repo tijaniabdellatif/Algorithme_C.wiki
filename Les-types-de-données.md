@@ -55,15 +55,7 @@ Alors pour résumer une variable en C est un conteneur en mémoire permettant de
 ```
 * [les variables en mémoire ](https://miro.com/welcomeonboard/aHGMs4WU33WbEj01k9RPunBOVh5OpdyWcG4Gy8slgsEjg2DtjpG0OaaQwc6ErgjM)
 
-
-
-
-
-
-
  ## _Hints_ :question: 
-
-`#define` : est un pré-processeur pour déclarer une constante 
  
 Votre premier programme en C 👍 
 ```
@@ -78,3 +70,49 @@ int main()
 
 
 ```
+
+Votre deuxième programme en C 👍 
+```
+#include<stdio.h>
+
+#define false 0
+#define true !false
+
+typedef int bool;
+bool isMax(int a,int b)
+{
+
+    if(a>b)
+    {
+       return true;
+    }
+
+    else {
+        return false;
+    }
+}
+
+
+int main()
+{
+    printf("+++++++++++++++++++++\n");
+    printf("%ld Octet\n",sizeof(char));
+    printf("%ld Octet\n",sizeof(short));
+    printf("%ld Octet\n",sizeof(int));
+    printf("%ld Octet\n",sizeof(float));
+    printf("%ld Octet\n",sizeof(long));
+      printf("%ld Octet\n",sizeof(double));
+
+
+      printf("Bool : %d\n",isMax(7,5));
+      printf("+++++++++++++++++++++");
+      return 0;
+
+}
+```
+
+:warning: En C le type `boolean = true or false` n'existe pas, alors on doit le définir si besoin
+
+## Astuces :heavy_check_mark: 
+* `#define`: est un préprocesseur pour définir une constante 
+* `typedef` : est préprocesseur pour définir un nouveau type de donnée 
