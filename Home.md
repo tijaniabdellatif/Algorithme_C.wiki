@@ -1,1 +1,8 @@
 Welcome to the Algorithme_C wiki!
+
+# Sommaire : 
+1. [Introduction ](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Introduction)
+2. [Le langage C ](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Le-langage-C)
+3. [Les types de données](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-types-de-donn%C3%A9es)
+4. [L'affichage et la lecture sur l'écran ](https://github.com/tijaniabdellatif/Algorithme_C/wiki/L'affichage--et-la-lecture-sur-l'ecran-d'une-variable)
+
