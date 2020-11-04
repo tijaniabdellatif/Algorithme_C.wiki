@@ -8,7 +8,7 @@ Une variable est à la fois déclaré et défini sur la mémoire pour enfin l'ut
 
 ### _Exemple_ : 
 ***
-```
+```CSS
 #include<stdio.h>
 
 int main()
