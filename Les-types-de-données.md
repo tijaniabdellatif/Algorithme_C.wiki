@@ -62,5 +62,19 @@ Alors pour résumer une variable en C est un conteneur en mémoire permettant de
 
 
  ## _Hints_ :question: 
+
 `#define` : est un pré-processeur pour déclarer une constante 
  
+Votre premier programme en C 👍 
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    printf("Hello world!\n");
+    return 0;
+}
+
+
+```
