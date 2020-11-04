@@ -115,4 +115,5 @@ int main()
 
 ## Astuces :heavy_check_mark: 
 * `#define`: est un préprocesseur pour définir une constante 
-* `typedef` : est préprocesseur pour définir un nouveau type de donnée 
+* `typedef` : est un préprocesseur pour définir un nouveau type de donnée 
+* `sizeof()` : est une fonction prédéfinie qui retoune la taille d'une variable en octets
