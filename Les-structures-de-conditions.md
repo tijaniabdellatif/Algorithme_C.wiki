@@ -68,5 +68,11 @@ if(<conditon> && <condition> || <condition>)
 
 Un petit rappel sur les portes logiques et les opérations de comparaison : 
 
+| A      | B | A and B        
+| ------------- |:-------------:|:-------------:
+| 0   | 0| | 0|
+| 0   | 1| | 0|
+| 1   | 0| | 0|
+| 1  | 1| | 1|
 
 
