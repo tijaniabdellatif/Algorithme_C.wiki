@@ -101,9 +101,59 @@ Un petit rappel sur les portes logiques et les opérations de comparaison :
 | <= | inférieur ou égal     | 
 | != | est différent de     |      
 
-Enfin les structures de contrôle peuvent être interprété comme une arbre de décision 
+Enfin les structures de contrôle peuvent être interprétés comme une arbre de décision 
 
 🏷️  [Arbre de décision simple](https://miro.com/welcomeonboard/6Gz47NncAh8vFKG0mjfDuNnfjwKOG3uPv2uF74GkrrTjNruDeiYk3orINAoTSo9x) 
+
+
+### Switch Case :
+***
+Le switch case est un traitement par cas, il nous permet de lister toutes les combinaisons possible dans programme, reprenons l'exemple ci-dessus on qualifie l'âge pour savoir si la personne il est majeur ou mineur, en utilisant switch case on peut même ajouter une dernière conditions ou la personne vraiment à des problème d'âge ( C'est une possibilité parmi d'autres).
+
+🏷️ Syntaxe de base : 
+
+```CSS
+switch(condition)
+{
+    case 1 : instructions; break;
+    case 2 : instructions;break;
+    ....
+    case n : instructions; break;
+    default:instructions;
+}
+
+```
+
+
+### Switch Case :
+***
+
+Les ternaires c'est une écriture simplifié des constructions de conditions `if..else`, de telle façon qu'on se pose une question qui nous permet de valider la condition initiale 
+
+🏷️ Exemple : 
+
+```CSS
+int result = val1 > val2 ? val1:val2;
+/*  
+
+Si on veut faire une superposition et traduire ce petit programme on obtient
+
+int result = val1 > val2;
+
+if(result)
+{
+  return val1;
+}
+
+else 
+{
+   return val2;
+}
+
+
+*/
+```
+
 
   
 
