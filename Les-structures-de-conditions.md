@@ -128,7 +128,7 @@ switch(condition)
 ### Les ternaires:
 ***
 
-Les ternaires c'est une écriture simplifié des constructions de conditions `if..else`, de telle façon qu'on se pose une question qui nous permet de valider la condition initiale 
+Les ternaires c'est une écriture simplifiée des constructions de conditions `if..else`, de telle façon qu'on se pose une question qui nous permet de valider la condition initiale 
 
 🏷️ Exemple : 
 
