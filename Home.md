@@ -6,4 +6,6 @@ Welcome to the Algorithme_C wiki!
 3. [Les types de données](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-types-de-donn%C3%A9es)
 4. [L'affichage et la lecture sur l'écran ](https://github.com/tijaniabdellatif/Algorithme_C/wiki/L'affichage--et-la-lecture-sur-l'ecran-d'une-variable)
 5. [Les opérations liées aux types](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-op%C3%A9rations-li%C3%A9es-aux-types)
+6. [Constantes et macros](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Constantes-et-Macros)
+
 
