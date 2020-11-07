@@ -63,3 +63,64 @@ On a 4 types de fonctions en C, chaque fonction à ses particularités et le ré
 Pour ne pas confondre le type avec l'élément de retour, l'élément de retour peut être un tableau des entiers, un entier ou un double comme il peut etre un tableau des chaines de caractères, ce qui veut dire que l'élément et le type c'est tout à fait diffèrent  
 
 [Visitez ce lien pour plus d'informations sur les types de fonctions](https://miro.com/welcomeonboard/8HheW5IypJHmaOZEtmIctso3G9cG24IZokGXcqImyhJQRF7GmLGaiUQcpEpq050A)
+
+**__Exemples__** : 
+***
+
+🏷️ Premier Type :
+```CSS
+input -> f(x) -> output
+int somme(int a,int b)
+{
+    return a+b;
+}
+```
+🏷️ Deuxième Type :
+
+```CSS
+input -> f(x) -> void
+void getAge(int age)
+{
+    printf("Votre age est %d\n",age);
+}
+```
+
+🏷️ Troisième Type :
+
+```CSS
+noinput -> f(x) -> return output
+int setAge()
+{
+    int age = 0;
+    printf("Tapez votre age");
+    scanf("%d",&age);
+    return age;
+}
+```
+🏷️ Quatrième Type :
+
+```CSS
+noinput -> f(x) -> no output (return void)
+void getSexe()
+{
+    char sex;
+    printf("entrez votre sex");
+    scanf("%c",&age);
+    if(sex == "M")
+    {
+       printf("Vous êtes du sexe Masculin\n");
+    }
+
+    else if(sex = "F")
+    {
+         printf("Vous êtes du sexe Féminin\n");
+    }
+
+    else
+    {
+         printf("C'sest hors de moi 😮  \n");
+    }
+}
+```
+
+
