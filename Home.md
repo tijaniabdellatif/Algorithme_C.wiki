@@ -10,6 +10,6 @@ Welcome to the Algorithme_C wiki!
 7. [Les structures des conditions](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-structures-de-conditions)
 8. [Les structures des controles](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-structures-de-contr%C3%B4les)
 9. [Les fonctions](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-fonctions)
-10.[Les Tableaux](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-tableaux)
+10. [Les Tableaux](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Les-tableaux)
 11. [Annexe](https://github.com/tijaniabdellatif/Algorithme_C/wiki/Annexe)
 
