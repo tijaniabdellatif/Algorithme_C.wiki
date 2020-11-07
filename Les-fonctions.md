@@ -111,7 +111,7 @@ void getSexe()
        printf("Vous êtes du sexe Masculin\n");
     }
 
-    else if(sex = "F")
+    else if(sex == "F")
     {
          printf("Vous êtes du sexe Féminin\n");
     }
