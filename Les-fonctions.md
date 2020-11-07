@@ -46,4 +46,20 @@ int somme(int a,int b)
 }
 
 ```
+> type : le type de retour qui peut etre : void (retourne rien) , int , float , double etc...
 
+> argument : les paramètres qu'on peux passer à une fonction pour permettre l'utilisation de la fonction.
+
+> element:type : Si la fonction est de type int alors le résultat de retour est de type int, et c'est une règle général pour tout type de fonction
+
+
+__Les types de fonctions__ : 
+***
+
+On a 4 types de fonctions en C, chaque fonction à ses particularités et le résultat de retour qui lui correspond, il faut faire attention avec `input` et ce que la fonction va retourner comme résultat 
+
+⚠️ Nota bene : 
+
+Pour ne pas confondre le type avec l'élément de retour, l'élément de retour peut être un tableau des entiers, un entier ou un double comme il peut etre un tableau des chaines de caractères, ce qui veut dire que l'élément et le type c'est tout à fait diffèrent  
+
+[Visitez ce lien pour plus d'informations sur les types de fonctions](https://miro.com/welcomeonboard/8HheW5IypJHmaOZEtmIctso3G9cG24IZokGXcqImyhJQRF7GmLGaiUQcpEpq050A)
