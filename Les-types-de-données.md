@@ -19,7 +19,7 @@ le langage C est fortement typé, car il travaille directement avec la mémoire,
 ***
 * *entier*  : `int = 4 octet` `long = 8 octet`
 * *réels* : `float = 4 octet`  `double = 8 octet`
-* *caractère* : `char = 4 octet`
+* *caractère* : `char = 1 octet`
 * *Chaine de caractères* : `ASCI CODE = c'est un tableau des caracteres speciaux de 256 caractere de 0 à 255`
 
 ### _Déclaration d'un type_:
